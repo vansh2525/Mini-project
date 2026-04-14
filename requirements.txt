@@ -1,0 +1,5 @@
+streamlit
+opencv-python
+deepface; python_version < "3.12"
+numpy
+pandas
